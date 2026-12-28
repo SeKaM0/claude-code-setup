@@ -27,7 +27,7 @@ If a rule must always hold, it is a hook. If it is knowledge, it is a skill.
 The [feature-slice](.claude/skills/feature-slice/SKILL.md) skill runs the flow:
 
 ```mermaid
-flowchart LR
+flowchart TD
   T[Backlog task] --> P[planner]
   P --> A{I approve the plan}
   A --> E1[api-engineer] --> R1[api-reviewer]
